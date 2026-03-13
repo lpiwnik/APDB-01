@@ -1,0 +1,26 @@
+## --- JETBRAINS (Rider) ---
+.idea/
+*.sln.iml
+*.idea.iml
+
+## --- MSBUILD / C# ---
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+*.pdb
+*.suo
+*.user
+*.sln.doccache
+
+## --- MACOS (To co psuje ZIPy) ---
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+._*
+
+## --- USER SPECIFIC ---
+*.user
+*.userosscache
+*.sln.dotSettings.user
