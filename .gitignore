@@ -13,7 +13,7 @@
 *.user
 *.sln.doccache
 
-## --- MACOS (To co psuje ZIPy) ---
+## --- MACOS  ---
 .DS_Store
 .AppleDouble
 .LSOverride
